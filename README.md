@@ -4,6 +4,11 @@
 
 Check per-earbud and charging case battery levels, switch noise cancellation modes, tune EQ & Dynamic Bass Engine, customize touch controls, manage dual connection, and get a sleek floating Live Connection Alert — completely **rootless**, **ad-free**, **account-free**, and **offline**.
 
+## Download
+
+- **[Download RealmePods-1.0.0.apk (2.4 MB)](https://github.com/RickDas32k/RealmePods/raw/main/releases/RealmePods-1.0.0.apk)** — Signed, R8-minified APK for Android 12+ (`minSdk = 31`).
+- *(Close realme Link before connecting so RealmePods can open the earbuds' `079A` RFCOMM channel.)*
+
 ## Features
 
 - **OnePods-inspired OLED Glass UI**: Pitch-black background, dark frosted glass cards with specular rim highlights, sculpted realme Buds Air 6 artwork, smooth spring toggles, and selectable accent themes (**Electric Blue**, **realme Gold**, **Jade Mint**).
