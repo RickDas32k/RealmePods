@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left earbud silhouette -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34,34 C27,34 22,39 22,45.5 C22,52 27,57 34,57 L36,57 L36,75 C36,77.2 37.8,79 40,79 L42,79 C44.2,79 46,77.2 46,75 L46,45.5 C46,39 40.6,34 34,34 Z" />
+    <!-- Left accent ring -->
+    <path
+        android:fillColor="#FF1469ED"
+        android:pathData="M32,42 A3.5,3.5 0 1,0 32,49 A3.5,3.5 0 1,0 32,42 Z" />
+    <!-- Right earbud silhouette -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M74,34 C67.4,34 62,39 62,45.5 L62,75 C62,77.2 63.8,79 66,79 L68,79 C70.2,79 72,77.2 72,75 L72,57 L74,57 C81,57 86,52 86,45.5 C86,39 81,34 74,34 Z" />
+    <!-- Right accent ring -->
+    <path
+        android:fillColor="#FFFFC915"
+        android:pathData="M76,42 A3.5,3.5 0 1,0 76,49 A3.5,3.5 0 1,0 76,42 Z" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RealmePods</string>
+    <string name="qs_tile_label">Buds Noise</string>
+    <string name="widget_battery_label">RealmePods Battery</string>
+    <string name="widget_noise_label">RealmePods Noise Control</string>
+    <string name="notification_channel_status">Buds Connection &amp; Battery</string>
+    <string name="notification_channel_alerts">Fall Detection &amp; Alerts</string>
+</resources>
